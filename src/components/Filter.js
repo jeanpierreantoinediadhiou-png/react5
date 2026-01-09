@@ -1,3 +1,4 @@
+// Composant pour filtrer les films par titre et note
 function Filter({ setSearchTitle, setSearchNote }) {
   return (
     <div>
